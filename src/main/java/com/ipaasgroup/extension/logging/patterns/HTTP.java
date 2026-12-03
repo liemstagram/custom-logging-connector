@@ -1,4 +1,4 @@
-package org.mulejoy.extension.logging.patterns;
+package com.ipaasgroup.extension.logging.patterns;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.mule.runtime.extension.api.annotation.param.Content;

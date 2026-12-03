@@ -40,10 +40,10 @@ Run `mvn clean package` — the POJO is generated automatically. No Java changes
 
 ## Adding a new integration pattern
 
-1. Create `src/main/java/org/mulejoy/extension/logging/patterns/YOURPATTERN.java` implementing `IntegrationPattern`:
+1. Create `src/main/java/com/ipaasgroup/extension/logging/patterns/YOURPATTERN.java` implementing `IntegrationPattern`:
 
 ```java
-package org.mulejoy.extension.logging.patterns;
+package com.ipaasgroup.extension.logging.patterns;
 
 import java.util.HashMap;
 

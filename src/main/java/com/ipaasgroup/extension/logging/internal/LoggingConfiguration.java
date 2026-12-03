@@ -1,6 +1,6 @@
-package org.mulejoy.extension.logging.internal;
+package com.ipaasgroup.extension.logging.internal;
 
-import org.mulejoy.extension.logging.internal.singleton.ConfigsSingleton;
+import com.ipaasgroup.extension.logging.internal.singleton.ConfigsSingleton;
 import org.mule.runtime.api.lifecycle.Disposable;
 import org.mule.runtime.api.lifecycle.Initialisable;
 import org.mule.runtime.api.lifecycle.InitialisationException;

@@ -55,7 +55,7 @@
 					<customAnnotator>org.mule.custom.annotation.utils.CustomMuleAnnotator</customAnnotator>
 					<sourceDirectory>${basedir}/src/main/resources/schema</sourceDirectory>
 					<outputDirectory>${project.build.directory}/generated-sources</outputDirectory>
-					<targetPackage>org.mulejoy.extension.logging.api.pojos</targetPackage>
+					<targetPackage>com.ipaasgroup.extension.logging.api.pojos</targetPackage>
 				</configuration>
 				<executions>
 					<execution>

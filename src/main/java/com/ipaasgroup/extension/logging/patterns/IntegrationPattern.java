@@ -1,4 +1,4 @@
-package org.mulejoy.extension.logging.patterns;
+package com.ipaasgroup.extension.logging.patterns;
 
 import java.io.IOException;
 import java.util.HashMap;
