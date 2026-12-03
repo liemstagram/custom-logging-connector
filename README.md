@@ -1,6 +1,6 @@
 # Custom Logging Connector
 
-**Mulejoy Consulting IP** | Mule 4 SDK Extension | v1.0.0
+**Consulting IP** | Mule 4 SDK Extension | v1.0.0
 
 ---
 
@@ -205,6 +205,6 @@ Bump the `<version>` in `pom.xml` for every client deployment iteration. Use sem
 
 ## IP Disclaimer
 
-This connector is **proprietary consulting IP** owned by Mulejoy. It is licensed for use within the scope of a specific client engagement. Redistribution, resale, or use outside the agreed engagement scope is not permitted without written authorization from Mulejoy.
+This connector is **proprietary consulting IP** owned by Liem Nguyen LLC. It is licensed for use within the scope of a specific client engagement. Redistribution, resale, or use outside the agreed engagement scope is not permitted without written authorization from Liem Nguyen LLC.
 
 This connector is not affiliated with, endorsed by, or supported by MuleSoft or Salesforce. It is a community/custom extension built on the public MuleSoft Java SDK.
