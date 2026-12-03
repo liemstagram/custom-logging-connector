@@ -29,7 +29,7 @@ mvn test
 ## Project layout
 
 ```
-src/main/java/org/mulejoy/extension/logging/
+src/main/java/com/ipaasgroup/extension/logging/
   internal/           # Core connector wiring (Extension, Configuration, Operations)
   internal/singleton/ # ConfigsSingleton — bridges config to scope operations
   patterns/           # Integration pattern subtypes (HTTP, BATCH, MESSAGING)
@@ -47,7 +47,7 @@ scripts/              # Deployment helpers
 
 ## Namespace
 
-All Java source lives under `org.mulejoy.extension.logging`. Never introduce `org.liem` or any personal namespace.
+All Java source lives under `com.ipaasgroup.extension.logging`. Never introduce `org.liem` or any personal namespace.
 
 ## Key architectural constraints
 
@@ -69,7 +69,7 @@ All Java source lives under `org.mulejoy.extension.logging`. Never introduce `or
 
 To add a new integration pattern (e.g., `SCHEDULER`):
 
-1. Create `src/main/java/org/mulejoy/extension/logging/patterns/SCHEDULER.java` implementing `IntegrationPattern`
+1. Create `src/main/java/com/ipaasgroup/extension/logging/patterns/SCHEDULER.java` implementing `IntegrationPattern`
 2. Add it to `@SubTypeMapping` in `LoggingExtension.java`
 3. No schema changes needed — pattern fields are handled separately from `loggerProcessor.json`
 

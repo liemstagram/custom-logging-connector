@@ -1,6 +1,6 @@
-package org.mulejoy.extension.logging.internal.singleton;
+package com.ipaasgroup.extension.logging.internal.singleton;
 
-import org.mulejoy.extension.logging.internal.LoggingConfiguration;
+import com.ipaasgroup.extension.logging.internal.LoggingConfiguration;
 
 import java.util.HashMap;
 import java.util.Map;

@@ -1,4 +1,4 @@
-package org.mulejoy.extension.logging.exception;
+package com.ipaasgroup.extension.logging.exception;
 
 import org.mule.runtime.extension.api.error.ErrorTypeDefinition;
 

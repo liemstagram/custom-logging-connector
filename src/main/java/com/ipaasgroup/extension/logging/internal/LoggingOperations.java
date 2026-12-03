@@ -1,4 +1,4 @@
-package org.mulejoy.extension.logging.internal;
+package com.ipaasgroup.extension.logging.internal;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
@@ -7,11 +7,11 @@ import com.fasterxml.jackson.databind.node.ObjectNode;
 import org.apache.commons.beanutils.BeanUtils;
 import org.apache.commons.beanutils.PropertyUtils;
 import org.joda.time.DateTime;
-import org.mulejoy.extension.logging.api.pojos.LoggerProcessor;
-import org.mulejoy.extension.logging.api.pojos.Priority;
-import org.mulejoy.extension.logging.api.pojos.ScopeTracePoint;
-import org.mulejoy.extension.logging.internal.singleton.ConfigsSingleton;
-import org.mulejoy.extension.logging.patterns.IntegrationPattern;
+import com.ipaasgroup.extension.logging.api.pojos.LoggerProcessor;
+import com.ipaasgroup.extension.logging.api.pojos.Priority;
+import com.ipaasgroup.extension.logging.api.pojos.ScopeTracePoint;
+import com.ipaasgroup.extension.logging.internal.singleton.ConfigsSingleton;
+import com.ipaasgroup.extension.logging.patterns.IntegrationPattern;
 import org.mule.runtime.api.component.location.ComponentLocation;
 import org.mule.runtime.api.meta.model.operation.ExecutionType;
 import org.mule.runtime.api.metadata.TypedValue;
@@ -165,7 +165,7 @@ public class LoggingOperations {
 			@DisplayName("Module configuration") @Example("Custom_Logging_Connector_Config") @Summary("Indicate which Global config should be associated with this Scope.") String configurationRef,
 			@Optional(defaultValue="INFO") Priority priority,
 			@Optional(defaultValue="OUTBOUND_REQUEST_SCOPE") ScopeTracePoint scopeTracePoint,
-			@Optional @Summary("If not set, defaults to org.mulejoy.extension.logging.CustomLogger category") String category,
+			@Optional @Summary("If not set, defaults to com.ipaasgroup.extension.logging.CustomLogger category") String category,
 			@Optional(defaultValue="#[attributes.headers.'x-transaction-id' default correlationId]")
 			@Placement(tab = "Advanced") @DisplayName("Transaction ID") String transactionId,
 			@Placement(tab = "Advanced") @Optional(defaultValue = "#[flow.name]") String flowName,
@@ -267,7 +267,7 @@ public class LoggingOperations {
 		if (category != null) {
 			jsonLogger = LoggerFactory.getLogger(category);
 		} else {
-			jsonLogger = LoggerFactory.getLogger("org.mulejoy.extension.logging.CustomLogger");
+			jsonLogger = LoggerFactory.getLogger("com.ipaasgroup.extension.logging.CustomLogger");
 		}
 		logger.debug("category set: " + jsonLogger.getName());
 	}

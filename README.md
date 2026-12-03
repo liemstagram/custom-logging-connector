@@ -191,7 +191,7 @@ See [`templates/pom-client-template.xml`](templates/pom-client-template.xml) for
 
 **To add a new log field:** Edit `src/main/resources/schema/loggerProcessor.json` — add a property entry following the existing pattern. Rebuild and redeploy. No Java changes required.
 
-**To add a new integration pattern:** Create a new class in `src/main/java/org/mulejoy/extension/logging/patterns/` implementing `IntegrationPattern`. Register it in the `@SubTypeMapping` annotation on `LoggingExtension`.
+**To add a new integration pattern:** Create a new class in `src/main/java/com/ipaasgroup/extension/logging/patterns/` implementing `IntegrationPattern`. Register it in the `@SubTypeMapping` annotation on `LoggingExtension`.
 
 **To change the log format from pretty-print to single-line:** In `LoggingOperations.java`, change the `isPrettyPrint` argument in `printObjectToLog(...)` calls from `true` to `false`. Single-line JSON is preferred for most log aggregators.
 

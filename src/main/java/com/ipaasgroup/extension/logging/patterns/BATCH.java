@@ -1,4 +1,4 @@
-package org.mulejoy.extension.logging.patterns;
+package com.ipaasgroup.extension.logging.patterns;
 
 import org.mule.runtime.extension.api.annotation.param.Optional;
 import org.mule.runtime.extension.api.annotation.param.Parameter;

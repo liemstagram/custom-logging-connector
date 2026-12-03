@@ -5,8 +5,8 @@
   Place this file at src/main/resources/log4j2.xml in your Mule application.
 
   Key loggers:
-    org.mulejoy.extension.logging.CustomLogger  — default category for all connector output
-    org.mulejoy.extension.logging               — connector internal diagnostics (set to WARN in prod)
+    com.ipaasgroup.extension.logging.CustomLogger  — default category for all connector output
+    com.ipaasgroup.extension.logging               — connector internal diagnostics (set to WARN in prod)
 
   Adjust the appender and log level to match your environment and log aggregator requirements.
 -->
@@ -38,7 +38,7 @@
     <Loggers>
 
         <!-- Custom Logging Connector output — this is what your log aggregator ingests -->
-        <AsyncLogger name="org.mulejoy.extension.logging.CustomLogger"
+        <AsyncLogger name="com.ipaasgroup.extension.logging.CustomLogger"
                      level="INFO"
                      additivity="false">
             <AppenderRef ref="RollingFile"/>
@@ -46,7 +46,7 @@
         </AsyncLogger>
 
         <!-- Connector internals — lower verbosity in production -->
-        <AsyncLogger name="org.mulejoy.extension.logging"
+        <AsyncLogger name="com.ipaasgroup.extension.logging"
                      level="WARN"
                      additivity="false">
             <AppenderRef ref="Console"/>

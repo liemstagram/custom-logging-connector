@@ -1,10 +1,10 @@
-package org.mulejoy.extension.logging.internal;
+package com.ipaasgroup.extension.logging.internal;
 
-import org.mulejoy.extension.logging.exception.LogErrorType;
-import org.mulejoy.extension.logging.patterns.BATCH;
-import org.mulejoy.extension.logging.patterns.HTTP;
-import org.mulejoy.extension.logging.patterns.IntegrationPattern;
-import org.mulejoy.extension.logging.patterns.MESSAGING;
+import com.ipaasgroup.extension.logging.exception.LogErrorType;
+import com.ipaasgroup.extension.logging.patterns.BATCH;
+import com.ipaasgroup.extension.logging.patterns.HTTP;
+import com.ipaasgroup.extension.logging.patterns.IntegrationPattern;
+import com.ipaasgroup.extension.logging.patterns.MESSAGING;
 import org.mule.runtime.api.meta.Category;
 import org.mule.runtime.extension.api.annotation.Configurations;
 import org.mule.runtime.extension.api.annotation.Export;
